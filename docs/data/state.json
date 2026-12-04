@@ -1,6 +1,6 @@
 {
- "last_bar": "2026-12-03T13:30:00-05:00",
- "last_bar_15": "2026-12-03T15:45:00-05:00",
+ "last_bar": "2026-12-04T13:30:00-05:00",
+ "last_bar_15": "2026-12-04T15:45:00-05:00",
  "decisions": {
   "ZS": "WAIT",
   "PANW": "WAIT",
@@ -14,7 +14,7 @@
   "ABNB": "WAIT",
   "PYPL": "WAIT",
   "V": "WAIT",
-  "GILD": "WATCH",
+  "GILD": "WAIT",
   "DIS": "WAIT",
   "RBLX": "WAIT",
   "ABBV": "WATCH",
