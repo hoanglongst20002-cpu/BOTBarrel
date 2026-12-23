@@ -1,6 +1,6 @@
 {
- "last_bar": "2026-12-22T09:30:00-05:00",
- "last_bar_15": "2026-12-22T14:30:00-05:00",
+ "last_bar": "2026-12-22T13:30:00-05:00",
+ "last_bar_15": "2026-12-22T15:45:00-05:00",
  "decisions": {
   "ZS": "WAIT",
   "PLTR": "WAIT",
@@ -12,15 +12,15 @@
   "CRWD": "WAIT",
   "TMO": "WAIT",
   "ANET": "WAIT",
-  "SPOT": "BUY",
+  "SPOT": "WAIT",
   "MA": "WAIT",
   "AMGN": "WATCH",
   "CHTR": "WATCH",
   "DIS": "WAIT",
   "V": "WAIT",
   "META": "WAIT",
-  "PYPL": "NO TRADE",
-  "GILD": "BUY",
+  "PYPL": "WAIT",
+  "GILD": "WAIT",
   "SNOW": "NO TRADE"
  },
  "rank_date": "2026-12-22",
