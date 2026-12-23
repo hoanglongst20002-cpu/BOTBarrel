@@ -1,6 +1,6 @@
 {
- "last_bar": "2026-12-23T09:30:00-05:00",
- "last_bar_15": "2026-12-23T14:00:00-05:00",
+ "last_bar": "2026-12-23T13:30:00-05:00",
+ "last_bar_15": "2026-12-23T15:45:00-05:00",
  "decisions": {
   "ZS": "WAIT",
   "PLTR": "WAIT",
@@ -13,9 +13,9 @@
   "TMO": "WAIT",
   "ANET": "WAIT",
   "MA": "WAIT",
-  "AMGN": "BUY",
+  "AMGN": "WAIT",
   "DIS": "WAIT",
-  "CHTR": "BUY",
+  "CHTR": "WAIT",
   "SPOT": "WATCH",
   "PYPL": "WAIT",
   "V": "WAIT",
